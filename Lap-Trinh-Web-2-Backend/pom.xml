@@ -7,7 +7,7 @@
         <artifactId>spring-boot-starter-parent</artifactId>
         <version>4.0.6</version>
         <relativePath/> </parent>
-    <groupId>com.dongphuckhanh</groupId>
+    <groupId>com.trannhatthanh</groupId>
     <artifactId>ltw2</artifactId>
     <version>0.0.1-SNAPSHOT</version>
     <name>ltw2</name>
