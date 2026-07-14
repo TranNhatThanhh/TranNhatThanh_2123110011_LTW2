@@ -1,0 +1,182 @@
+/* ===== Payment Gateway - Minimal QR Card ===== */
+
+.pg-wrapper {
+  min-height: 100vh;
+  background: #f8fafc;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem 1rem;
+  font-family: 'Inter', 'Roboto', sans-serif;
+}
+
+/* ---- Card ---- */
+.pg-card {
+  background: #ffffff;
+  border-radius: 20px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.05);
+  padding: 3rem 2rem 2.5rem;
+  width: 100%;
+  max-width: 420px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  animation: cardSlideUp 0.5s ease-out;
+}
+
+@keyframes cardSlideUp {
+  from { opacity: 0; transform: translateY(30px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+/* ---- Icon Circle ---- */
+.pg-icon-circle {
+  width: 56px;
+  height: 56px;
+  border-radius: 12px;
+  background: #f1f5f9;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 1.5rem;
+}
+
+/* ---- Title ---- */
+.pg-title {
+  font-size: 1.4rem;
+  font-weight: 800;
+  color: #1e293b;
+  margin: 0 0 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  text-align: center;
+}
+
+/* ---- Amount ---- */
+.pg-amount-row {
+  display: flex;
+  align-items: baseline;
+  gap: 0.4rem;
+  margin-bottom: 1.5rem;
+}
+
+.pg-amount-label {
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: #94a3b8;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.pg-amount-value {
+  font-size: 1.5rem;
+  font-weight: 800;
+  color: #3b82f6;
+}
+
+/* ---- QR Container ---- */
+.pg-qr-container {
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 1rem;
+  margin-bottom: 2rem;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.04);
+  border: 1px solid #f1f5f9;
+}
+
+.pg-qr-image {
+  width: 250px;
+  height: 250px;
+  object-fit: contain;
+  display: block;
+  border-radius: 8px;
+}
+
+/* ---- Instructions ---- */
+.pg-instructions {
+  text-align: center;
+  margin-bottom: 2rem;
+  color: #64748b;
+  font-size: 0.75rem;
+  font-style: italic;
+  letter-spacing: 0.3px;
+  line-height: 1.6;
+}
+
+.pg-instructions p {
+  margin: 0;
+}
+
+/* ---- Buttons ---- */
+.pg-buttons {
+  display: flex;
+  gap: 1rem;
+  width: 100%;
+}
+
+.pg-btn-cancel {
+  flex: 1;
+  padding: 14px 20px;
+  background: #ffffff;
+  color: #64748b;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  font-weight: 600;
+  font-size: 0.85rem;
+  cursor: pointer;
+  letter-spacing: 0.5px;
+  transition: all 0.25s ease;
+  text-transform: uppercase;
+}
+
+.pg-btn-cancel:hover {
+  background: #f8fafc;
+  border-color: #cbd5e1;
+  color: #475569;
+}
+
+.pg-btn-confirm {
+  flex: 1.3;
+  padding: 14px 20px;
+  background: #f43f5e;
+  color: #ffffff;
+  border: none;
+  border-radius: 10px;
+  font-weight: 600;
+  font-size: 0.85rem;
+  cursor: pointer;
+  letter-spacing: 0.5px;
+  transition: all 0.25s ease;
+  text-transform: uppercase;
+}
+
+.pg-btn-confirm:hover {
+  background: #e11d48;
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(225, 29, 72, 0.25);
+}
+
+.pg-btn-confirm:active {
+  transform: translateY(0);
+}
+
+/* ---- Responsive ---- */
+@media (max-width: 480px) {
+  .pg-card {
+    padding: 2rem 1.25rem 1.5rem;
+  }
+
+  .pg-title {
+    font-size: 1.2rem;
+  }
+
+  .pg-amount-value {
+    font-size: 1.3rem;
+  }
+
+  .pg-qr-image {
+    width: 220px;
+    height: 220px;
+  }
+}
