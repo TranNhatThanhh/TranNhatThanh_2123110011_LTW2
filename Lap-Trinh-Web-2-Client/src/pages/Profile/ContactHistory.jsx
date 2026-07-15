@@ -83,7 +83,7 @@ const ContactHistory = () => {
     <div className="contact-history-page">
       <div className="section-header">
         <h2>Lịch sử hỗ trợ</h2>
-        <p>Theo dõi tiến độ xử lý các yêu cầu hỗ trợ mà bạn đã gửi cho Nova Store.</p>
+        <p>Theo dõi tiến độ xử lý các yêu cầu hỗ trợ mà bạn đã gửi cho chúng tôi.</p>
       </div>
 
       {contacts.length === 0 ? (

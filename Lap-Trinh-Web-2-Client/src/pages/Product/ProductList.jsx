@@ -167,8 +167,8 @@ const ProductList = ({ isSalePage = false }) => {
   return (
     <div className="product-list-page">
       <div className="page-header-banner">
-        <h1>{isSalePage ? 'Khuyến Mãi Khủng' : 'Bộ Sưu Tập Giày Thể Thao'}</h1>
-        <p>{isSalePage ? 'Săn ngay những deal cực sốc với giá tốt nhất' : 'Hàng trăm mẫu giày đang chờ bạn khám phá'}</p>
+        <h1>{isSalePage ? 'Khuyến Mãi Khủng' : 'Bộ Sưu Tập Sản Phẩm'}</h1>
+        <p>{isSalePage ? 'Săn ngay những deal cực sốc với giá tốt nhất' : 'Hàng trăm sản phẩm đang chờ bạn khám phá'}</p>
       </div>
 
       <div className="product-list-container">
@@ -180,7 +180,7 @@ const ProductList = ({ isSalePage = false }) => {
               <input 
                 type="text" 
                 name="search" 
-                placeholder="Tên đôi giày..." 
+                placeholder="Tên sản phẩm ..." 
                 value={filter.search}
                 onChange={handleFilterChange}
               />
@@ -195,7 +195,7 @@ const ProductList = ({ isSalePage = false }) => {
                 className={filter.categoryId === '' ? 'active' : ''}
                 onClick={() => { setFilter(prev => ({...prev, categoryId: ''})); setCurrentPage(1); }}
               >
-                Tất cả đôi giày
+                Tất cả sản phẩm     
               </li>
               {categories.filter(cat => !cat.parentId).map(parent => {
                 const hasChildren = categories.some(cat => cat.parentId === parent.id);
@@ -332,7 +332,7 @@ const ProductList = ({ isSalePage = false }) => {
               )}
             </>
           ) : (
-            <div className="empty-msg">Không tìm thấy đôi giày nào phù hợp với bộ lọc.</div>
+            <div className="empty-msg">Không tìm thấy sản phẩm nào phù hợp với bộ lọc.</div>
           )}
         </div>
       </div>

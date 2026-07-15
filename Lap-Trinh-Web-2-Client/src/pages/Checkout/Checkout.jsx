@@ -219,7 +219,7 @@ const Checkout = () => {
             Mã đơn hàng: <strong>#{placedOrder.id || Math.floor(Math.random() * 100000)}</strong>
           </div>
           <p className="success-message">
-            Cảm ơn bạn đã tin tưởng Nova Store. Đơn hàng của bạn đang được xử lý và sẽ giao đến trong thời gian sớm nhất. 
+            Cảm ơn bạn đã tin tưởng Điện Lạnh Tiến Lộc. Đơn hàng của bạn đang được xử lý và sẽ giao đến trong thời gian sớm nhất. 
             Thông tin chi tiết đã được gửi đến email <strong>{formData.deliveryEmail}</strong>.
           </p>
           <div className="success-actions">

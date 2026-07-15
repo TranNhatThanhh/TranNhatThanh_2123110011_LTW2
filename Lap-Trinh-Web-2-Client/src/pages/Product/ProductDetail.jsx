@@ -244,7 +244,7 @@ const ProductDetail = () => {
           {/* Info Section */}
           <div className="detail-info-sec">
             <h1 className="detail-title">{product.name || product.title}</h1>
-            <div className="detail-category">{product.category?.name || 'Giày thể thao nam'}</div>
+            <div className="detail-category">{product.category?.name || 'Sản phẩm'}</div>
             
             <div className="detail-price">
               {product.productSale?.pricesale ? (

@@ -132,7 +132,7 @@ const VerifyAccount = () => {
               <div className="auth-brand-logo">
                 <span style={{color: 'white', fontWeight: 900, fontSize: '20px'}}>S</span>
               </div>
-              Nova Store
+              Shop Điện Lạnh
             </div>
 
             <div className="auth-hero-text">

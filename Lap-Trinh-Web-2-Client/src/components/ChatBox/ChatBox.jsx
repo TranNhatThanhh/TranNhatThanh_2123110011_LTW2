@@ -140,7 +140,7 @@ const ChatBox = () => {
         <div className="chat-header">
           <div className="chat-title">
             <span className="online-dot"></span>
-            Nova Store AI
+            META AI
           </div>
           <button onClick={() => setIsOpen(false)} className="close-btn"><X size={20}/></button>
         </div>

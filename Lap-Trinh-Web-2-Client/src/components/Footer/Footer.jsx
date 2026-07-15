@@ -1,7 +1,7 @@
-import React from 'react';
-import { Link } from 'react-router-dom';
-import { MapPin, Phone, Mail } from 'lucide-react';
-import './Footer.css';
+import React from "react";
+import { Link } from "react-router-dom";
+import { MapPin, Phone, Mail } from "lucide-react";
+import "./Footer.css";
 
 const Footer = () => {
   return (
@@ -9,15 +9,38 @@ const Footer = () => {
       <div className="footer-top">
         {/* Column 1: About */}
         <div className="footer-column">
-          <h3>Về Nova Store</h3>
+          <h3>Về Điện Lạnh Tiến Lộc</h3>
           <p>
-            Nova Store - Thiên đường giày thể thao dành cho bạn. Chúng tôi cam kết mang đến những 
-            sản phẩm tốt nhất, phong cách nhất và đảm bảo chất lượng cùng độ bền.
+            Điện Lạnh Tiến Lộc chuyên cung cấp các sản phẩm điện lạnh chính hãng
+            như máy lạnh, tủ lạnh, máy giặt, tủ đông và các thiết bị điện gia
+            dụng. Chúng tôi luôn cam kết mang đến sản phẩm chất lượng, giá cả
+            hợp lý và dịch vụ chăm sóc khách hàng tận tâm.
           </p>
           <div className="footer-socials">
-            <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" className="social-icon">FB</a>
-            <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" className="social-icon">IG</a>
-            <a href="https://twitter.com" target="_blank" rel="noopener noreferrer" className="social-icon">TW</a>
+            <a
+              href="https://facebook.com"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="social-icon"
+            >
+              FB
+            </a>
+            <a
+              href="https://instagram.com"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="social-icon"
+            >
+              IG
+            </a>
+            <a
+              href="https://twitter.com"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="social-icon"
+            >
+              TW
+            </a>
           </div>
         </div>
 
@@ -25,11 +48,21 @@ const Footer = () => {
         <div className="footer-column">
           <h3>Chính Sách</h3>
           <ul>
-            <li><Link to="/about">Giới thiệu cửa hàng</Link></li>
-            <li><Link to="/policy/doi-tra">Chính sách đổi trả</Link></li>
-            <li><Link to="/policy/giao-hang">Chính sách giao hàng</Link></li>
-            <li><Link to="/policy/dieu-khoan">Điều khoản sử dụng</Link></li>
-            <li><Link to="/policy/bao-mat">Bảo mật thông tin</Link></li>
+            <li>
+              <Link to="/about">Giới thiệu cửa hàng</Link>
+            </li>
+            <li>
+              <Link to="/policy/doi-tra">Chính sách đổi trả</Link>
+            </li>
+            <li>
+              <Link to="/policy/giao-hang">Chính sách giao hàng</Link>
+            </li>
+            <li>
+              <Link to="/policy/dieu-khoan">Điều khoản sử dụng</Link>
+            </li>
+            <li>
+              <Link to="/policy/bao-mat">Bảo mật thông tin</Link>
+            </li>
           </ul>
         </div>
 
@@ -39,24 +72,25 @@ const Footer = () => {
           <ul className="footer-contact">
             <li>
               <MapPin size={18} />
-              <span>123 Đường Giày Thể Thao, Quận 1, TP. Hồ Chí Minh</span>
+              <span>123 Đường Nguyễn Văn Linh, Quận 7, TP. Hồ Chí Minh</span>
             </li>
             <li>
               <Phone size={18} />
-              <span>0123 456 789 (Hotline)</span>
+              <span>0374756593 (Hotline)</span>
             </li>
             <li>
               <Mail size={18} />
-              <span>contact@Nova Store.vn</span>
+              <span>contact@tienloc.com</span>
             </li>
           </ul>
         </div>
-
-
       </div>
 
       <div className="footer-bottom">
-        <p>&copy; {new Date().getFullYear()} Nova Store. Mọi mẫu giày đều ở đây!</p>
+        <p>
+          &copy; {new Date().getFullYear()} Điện Lạnh Tiến Lộc. Chuyên cung cấp
+          các sản phẩm điện lạnh chính hãng.
+        </p>
       </div>
     </footer>
   );
